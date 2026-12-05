@@ -245,9 +245,13 @@ button{
 
 /* Those are all for dropdown menus. */
 
-svg:hover,
 [id="onClickHintspotify:collection:local-files"] + * svg{
   fill: #ffffff !important;
+}
+
+button:has(svg):hover,
+button:has(svg):hover svg{
+  --currentcolor: #FFFFFF !important;
 }
 
 /* This is to make svg icons fully white when hovered */
@@ -387,8 +391,9 @@ body,
   -webkit-text-fill-color: #121212 !important;
 }
 
-svg:hover{
-  fill: #000000 !important;
+button:has(svg):hover,
+button:has(svg):hover svg{
+  --currentcolor: #000000 !important;
 }
 
 svg{
