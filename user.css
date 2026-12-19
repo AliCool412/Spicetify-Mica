@@ -26,8 +26,8 @@ body,
   --spice-tab-active: #DDDDDD11 !important;
   --spice-main-elevated: transparent !important;
   --spice-highlight-elevated: #FFFFFF11 !important;
-  --center-ui-bg: #FFFFFF11 !important;
-  --center-ui-border: none !important;
+  --center-ui-bg: #3A3A3A4C !important;
+  --center-ui-border: #FFFFFFF0 !important;
   --popout: #2B2B2B !important;
   --input: #2B2B2B99 !important;
   --topbar: #202020CC !important;
@@ -380,7 +380,7 @@ body,
   --spice-player: #FFFFFF !important;
   --spice-tab-active: #DDDDDD !important;
   --spice-highlight-elevated: #CCCCCC !important;
-  --center-ui-bg: transparent !important;
+  --center-ui-bg: #000000F0 !important;
   --center-ui-border: 1px solid #00000022 !important;
   --popout: #EEEEEE !important;
   --input: #FFFFFF !important;
