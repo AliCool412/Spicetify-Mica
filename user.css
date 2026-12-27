@@ -345,7 +345,7 @@ input[type="checkbox"] + *{
 
 /* This is for toggles. */
 
-[aria-modal="true"] {
+*:has(> * > * > * > [data-testid="search-modal-input"]) {
   background: transparent !important;
   box-shadow: none !important;
   --spice-player: transparent !important;
@@ -355,10 +355,6 @@ input[type="checkbox"] + *{
 *:has(> * > [data-testid="search-modal-input"]) {
   background: var(--popout) !important;
   border-radius: 8px !important;
-}
-
-[aria-modal="true"] *{
-  --spice-player: transparent !important;
 }
 
 /* This is for the spotlight search-adjacent search modal. */
